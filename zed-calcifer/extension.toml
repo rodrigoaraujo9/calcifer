@@ -1,0 +1,11 @@
+id = "calcifer-theme"
+name = "Calcifer"
+version = "0.1.0"
+schema_version = 1
+authors = ["Rodrigo Araujo"]
+description = "A theme inspired by Studio Ghibli, with blurred surfaces, muted red accents, and soft syntax colors."
+repository = "https://github.com/rodrigoaraujo9/calcifer"
+themes = ["themes/calcifer.json"]
+
+# Based on Kanso Zen (Blurred) from Kanso 1.0.5 by Webhooked.
+# https://github.com/webhooked/kanso-zed
